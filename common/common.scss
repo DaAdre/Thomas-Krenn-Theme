@@ -161,11 +161,14 @@ h4 {
 }
 
 .btn-primary {
-  /* Weiss statt Schwarz (bewusste Entscheidung trotz schwaecherem Kontrast
-     ca. 2.3:1 auf dem hellen Orange - faellt rechnerisch unter WCAG AA,
-     wurde aber ausdruecklich so gewuenscht). Der Hover-Ton unten ist bewusst
-     deutlich dunkler, dort liegt der Kontrast mit Weiss bei ca. 4:1. */
-  color: #fff;
+  /* --secondary statt einem festen Hex: in Light ist --secondary naheza
+     Weiss (f7f8fa), in Dark nahezu Schwarz (161719) - genau das gewuenschte
+     "Weiss in Light, dunkel in Dark" ergibt sich dadurch automatisch pro
+     Schema, ganz ohne Schema-Abfrage. (Hinweis: in Light bleibt der
+     rechnerische Kontrast mit ca. 2.3:1 unter WCAG AA - bewusst in Kauf
+     genommen. Der Hover-Ton unten ist deutlich dunkler, dort liegt der
+     Kontrast in Light bei ca. 3.7:1, in Dark bei ca. 4.9:1.) */
+  color: var(--secondary);
   /* 700 statt 600: "TK Theme Font" registriert nur 300/400/700 (siehe
      @font-face oben) - bei 600 greift kein exaktes Gewicht, der Browser
      gleicht das durch Synthese aus, die neben der echten Bold-Schriftdatei
@@ -178,7 +181,7 @@ h4 {
   &:hover,
   &:focus-visible {
     background: var(--tertiary-hover);
-    color: #fff;
+    color: var(--secondary);
   }
 }
 
