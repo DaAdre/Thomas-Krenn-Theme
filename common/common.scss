@@ -1457,8 +1457,13 @@ html.tk-category-tiles-active #main-outlet {
   transition: border-color 0.15s ease, background 0.15s ease;
 
   &:hover {
-    border-color: var(--tk-panel-border);
-    background: rgba(var(--tertiary-rgb), 0.05);
+    border-color: var(--tk-orange);
+    background: rgba(var(--tertiary-rgb), 0.07);
+  }
+
+  &:hover .tk-cat-tile__icon {
+    border-color: var(--tk-orange);
+    background: rgba(var(--tertiary-rgb), 0.16);
   }
 }
 
@@ -1471,6 +1476,7 @@ html.tk-category-tiles-active #main-outlet {
   border-radius: 10px;
   background: var(--tk-hairline);
   color: var(--tk-cat-color, var(--tk-orange));
+  transition: border-color 0.15s ease, background 0.15s ease;
 }
 
 .tk-cat-tile__body {
