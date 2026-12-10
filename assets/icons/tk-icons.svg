@@ -399,4 +399,48 @@
   <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M12 3c-1.9891 0 -3.89678 0.79018 -5.3033 2.1967S4.5 8.51088 4.5 10.5c0 5.921 -1.5 8.25 -1.5 8.25h18s-1.5 -2.329 -1.5 -8.25c0 -1.98912 -0.7902 -3.89678 -2.1967 -5.3033S13.9891 3 12 3m0 0V0.75" stroke-width="1.5"></path>
   <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M9.59052 21.752c0.18615 0.3769 0.45918 0.7069 0.79908 0.9614 0.465 0.3481 1.0301 0.5362 1.6109 0.5362s1.1459 -0.1881 1.6109 -0.5362c0.3399 -0.2545 0.6129 -0.5845 0.7991 -0.9614" stroke-width="1.5"></path></g></symbol>
 
+  <symbol id="tk-branch" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><defs></defs>
+  <path d="M4 3.75a3 3 0 1 0 6 0 3 3 0 1 0 -6 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="M4 20.25a3 3 0 1 0 6 0 3 3 0 1 0 -6 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="M14 6.75a3 3 0 1 0 6 0 3 3 0 1 0 -6 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="m7 6.75 0 10.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="M17 9.75a4 4 0 0 1 -4 4h-3a3 3 0 0 0 -3 3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></g></symbol>
+
+  <symbol id="tk-close" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m0.75 23.249 22.5 -22.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="M23.25 23.249 0.75 0.749" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></g></symbol>
+
+  <symbol id="tk-paginate" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><defs></defs>
+  
+  <path d="M5.25 0.746h16.5s1.5 0 1.5 1.5v16.5s0 1.5 -1.5 1.5H5.25s-1.5 0 -1.5 -1.5v-16.5s0 -1.5 1.5 -1.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="M20.25 23.246h-18a1.5 1.5 0 0 1 -1.5 -1.5v-18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="m14.25 5.246 0 9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="m9.75 9.746 9 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></g></symbol>
+
+  <symbol id="tk-bin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g>
+    <path d="m1 5 22 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+    <path d="M14.25 1h-4.5a1.5 1.5 0 0 0 -1.5 1.5V5h7.5V2.5a1.5 1.5 0 0 0 -1.5 -1.5Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+    <path d="m9.75 17.75 0 -7.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+    <path d="m14.25 17.75 0 -7.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+    <path d="M18.86 21.62A1.49 1.49 0 0 1 17.37 23H6.63a1.49 1.49 0 0 1 -1.49 -1.38L3.75 5h16.5Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  </g></g></symbol>
+
+  <symbol id="tk-pencil" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22.192 1.814a3.631 3.631 0 0 0 -5.157 0.035L2.57 16.31 0.75 23.25l6.942 -1.819L22.157 6.97a3.628 3.628 0 0 0 0.035 -5.156Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="m16.621 2.263 5.122 5.12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="m14.532 4.351 5.122 5.12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="m2.57 16.31 3.59 1.532 1.536 3.584" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="M17.093 6.911 6.16 17.841" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></g></symbol>
+
+  <symbol id="tk-chat-bubble-dot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M22.9571 17.9571c0.1875 -0.1875 0.2929 -0.4419 0.2929 -0.7071V2.75c0 -0.26522 -0.1054 -0.51957 -0.2929 -0.70711 -0.1875 -0.18753 -0.4419 -0.29289 -0.7071 -0.29289H1.75c-0.26522 0 -0.51957 0.10536 -0.70711 0.29289C0.855357 2.23043 0.75 2.48478 0.75 2.75v14.5c0 0.2652 0.105357 0.5196 0.29289 0.7071 0.18754 0.1875 0.44189 0.2929 0.70711 0.2929H7.5v4l4 -4h10.75c0.2652 0 0.5196 -0.1054 0.7071 -0.2929" stroke-width="1.5"></path>
+  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M11.25 5.5a0.75 0.75 0 1 0 1.5 0 0.75 0.75 0 1 0 -1.5 0" stroke-width="1.5"></path>
+  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M11.25 10a0.75 0.75 0 1 0 1.5 0 0.75 0.75 0 1 0 -1.5 0" stroke-width="1.5"></path>
+  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M11.25 14.5a0.75 0.75 0 1 0 1.5 0 0.75 0.75 0 1 0 -1.5 0" stroke-width="1.5"></path></g></symbol>
+
+  <symbol id="tk-messages-heart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12.75 0.75a10.485 10.485 0 0 0 -8.917 16.025L0.75 23.25l6.475 -3.084A10.5 10.5 0 1 0 12.75 0.75Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="m12.75 16.313 -4.475 -4.668a2.648 2.648 0 0 1 -0.5 -3.056h0a2.647 2.647 0 0 1 4.24 -0.688l0.731 0.73 0.731 -0.73a2.647 2.647 0 0 1 4.239 0.688h0a2.647 2.647 0 0 1 -0.5 3.056Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></g></symbol>
+
+  <symbol id="tk-megaphone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 15.25H4.5a3.75 3.75 0 0 1 0 -7.5h2.25Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="M6.75 15.25a22.3 22.3 0 0 1 12.366 3.744l1.134 0.756V3.25l-1.134 0.756A22.3 22.3 0 0 1 6.75 7.75Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="m23.25 10 0 3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+  <path d="M6.75 15.25A7.239 7.239 0 0 0 9 20.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></g></symbol>
+
 </svg>
